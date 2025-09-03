@@ -1,0 +1,151 @@
+
+.pro-p-link{    /* Start module */
+    color: #E4B80C;
+    border: 1px solid #E4B80C;
+    border-radius: 50px !important; 
+}
+.pro-p-link:hover{
+    border: 1px solid #E4B80C;
+    background-color: white;
+    color: #E4B80C;
+}
+.act{   
+    background-color: #E4B80C !important;   
+    color: white !important;
+}
+/* End module */
+
+
+.toast { /* Start module */
+    width: 400px !important; 
+    font-size: 16px; 
+    padding: 10px; 
+    z-index: 9999; 
+    margin-top: 35px !important;
+}
+#toast-container {
+    z-index: 9999; 
+}
+/* End module */
+
+
+.toastr {
+    font-size: 16px; /* Change font size */
+    color: #ffffff;  /* Change font color for the text */
+}
+
+
+.toast-success {
+    background-color: #28a745; /* Change success background color */
+}
+
+.toast-error {
+    background-color: #dc3545; /* Change error background color */
+}
+ .clr:hover{
+    background-color: #dc3545;
+    border-radius: 0.3rem;
+ }
+
+ .form-control:focus, .form-select:focus, textarea:focus {
+    border-color: #dc3545;
+    box-shadow: none; 
+    outline: none;
+}
+
+.variant__buy--now__btn {
+    background-color: #f7911e; /* Your button color */
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    display: inline-block;
+    position: relative;
+}
+
+.variant__buy--now__btn:hover {
+    transform: scale(1);
+    box-shadow: 0 6px 10px rgba(0, 0, 0, 0.15);
+    background-color: #f7911e; 
+    animation: bounce 0.5s ease-out;
+}
+
+/* Animation on page load (button bouncing in) */
+@keyframes bounceIn {
+    0% {
+        transform: translateY(-30px);
+        opacity: 0;
+    }
+    50% {
+        transform: translateY(15px);
+        opacity: 1;
+    }
+    100% {
+        transform: translateY(0);
+    }
+}
+
+.variant__buy--now__btn {
+    animation: bounceIn 1s ease-out;
+}
+
+.exzoom .exzoom_img_box {
+    background: none !important;
+    
+}
+.exzoom .exzoom_img_ul_outer {
+    border: none !important;
+}
+.exzoom_zoom_outer{
+    border: 1px solid lightgrey !important;
+}
+
+.exzoom .exzoom_nav {
+    position: relative !important;
+    margin-bottom: 30px !important;
+}
+
+
+/* Guest Account css */
+.guest__account {
+    padding: 30px;
+    border: 2px solid #f0f0f0;
+    border-radius: 10px;
+    background-color: #fff;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.guest__icon {
+    margin-bottom: 15px;
+}
+
+.guest__title {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.guest__description {
+    font-size: 16px;
+    color: #777;
+    margin-bottom: 20px;
+}
+
+.btn--primary {
+    background-color: #4CAF50;
+    color: #fff;
+    padding: 10px 20px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: large;
+}
+
+.btn--primary:hover {
+    background-color: #45a049;
+    text-decoration: none;
+}
