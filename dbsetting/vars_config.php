@@ -30,6 +30,7 @@ define('SLIDERS'            , 'econ_sliders');
 define('PHOTO'              , 'econ_product_photos');
 define('REVIEW'             , 'econ_review');
 define('NEWSLETTER'         , 'ecom_newsletter');
+define('BLOGS'              , 'econ_blogs');
 
 define('VIEW'			    , (!empty($_REQUEST['view'])            ? cleanvars($_REQUEST['view'])      : ''));
 define('EDIT_ID'            , (!empty($_REQUEST['edit_id'])         ? cleanvars($_REQUEST['edit_id'])   : ''));

@@ -3,9 +3,24 @@ echo'
 <!doctype html>
 <html lang="en">
 <head>
-    <meta charset="utf-8">
-    <title>'.(ZONE ? moduleName(ZONE).' - ' : '').' '.moduleName(CONTROLER).' - '.TITLE_HEADER.'</title>
-    <meta name="description" content="'.TITLE_HEADER.'">
+    <meta charset="utf-8">';
+    if(isset($METADATA) && !empty($METADATA)){
+        echo'
+        <title>'.$METADATA['meta_title'].'</title>
+        <meta name="description" content="'.$METADATA['meta_desc'].'">
+        ';
+    }
+    else{
+        echo'
+        <title>'.((ZONE) ? $page_meta[CONTROLER][ZONE]['title'] : $page_meta[CONTROLER]['title']).'</title>
+        <meta name="description" content="'.((ZONE) ? $page_meta[CONTROLER][ZONE]['desc'] : $page_meta[CONTROLER]['desc']).'">
+        ';
+        // echo'
+        // <title>'.(ZONE ? moduleName(ZONE).' - ' : '').' '.moduleName(CONTROLER).' - '.TITLE_HEADER.'</title>
+        // <meta name="description" content="'.TITLE_HEADER.'">
+        // ';
+    }
+    echo'
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="google-site-verification" content="uFssOIh5q7xiW9NVm82F98ZhkSrGhqcLdJN_wef11yI"/>
     <link rel="stylesheet" href="'.SITE_URL.'assets/css/vendor/toastr.min.css">

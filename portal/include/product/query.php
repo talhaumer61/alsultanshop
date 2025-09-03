@@ -75,7 +75,7 @@ if(isset($_POST['submit_edit'])) {
 						,'meta_title'       =>	cleanvars($_POST['meta_title'])
 						,'meta_desc'   		=>	cleanvars($_POST['meta_desc'])
 						,'pdt_long_desc'	=>	htmlentities($_POST['pdt_long_desc'])
-						,'rating'		=>	cleanvars($_POST['rating'])
+						,'pdt_rating'		=>	cleanvars($_POST['pdt_rating'])
 						,'pdt_price'        =>	cleanvars($_POST['pdt_price'])
 						,'pdt_discount'     =>	cleanvars($_POST['pdt_discount'])
 						,'pdt_barcode'      =>	cleanvars($pdt_barcode)

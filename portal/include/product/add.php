@@ -55,7 +55,7 @@ echo'
     </div>
     <div class="col">
       <label class="mb-1" for="rating">Rating (1-5 Stars)</label>
-      <select id="rating" name="rating" class="form-control" required>
+      <select id="rating" name="pdt_rating" class="form-control" required>
           <option value="">Select a rating</option>';
           for($i=1; $i<= 5; $i++){
             echo'<option value="'.$i.'">'.$i.' Star</option>';

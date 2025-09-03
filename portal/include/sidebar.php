@@ -35,6 +35,13 @@ echo'
         </ul>     
       </li>      
       <li>
+        <a href="blogs.php">
+          <div class="parent-icon"><i class="material-icons-outlined">description</i>
+          </div>
+          <div class="menu-title">Blogs</div>
+        </a>
+      </li> 
+      <li>
         <a href="slider.php">
           <div class="parent-icon"><i class="material-icons-outlined">description</i>
           </div>
